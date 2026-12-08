@@ -1,0 +1,184 @@
+/* ==========================================================
+   RR Creations - style.css
+   1. Colours and fonts   2. Basic styles   3. Navigation
+   4. Hero   5. Sections   6. Gallery   7. Order steps
+   8. Contact form   9. Lightbox   10. Mobile (media queries)
+   To change the colour theme, only edit the variables below.
+   ========================================================== */
+
+/* 1. COLOURS AND FONTS */
+:root {
+  --page: #fff6f8;       /* soft blush page background */
+  --soft: #fbe3ea;       /* light pink for alternate sections */
+  --pink: #c2456f;       /* main rose pink (buttons, links) */
+  --pink-dark: #9c3459;  /* darker pink for hover */
+  --text: #4a2634;       /* deep plum for readable text */
+  --white: #ffffff;
+  --radius: 14px;
+}
+
+/* 2. BASIC STYLES */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body {
+  margin: 0;
+  font-family: "Quicksand", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--page);
+}
+h1, h2, h3 { line-height: 1.25; margin: 0 0 0.6em; }
+h1 { font-size: 2.6rem; }
+h2 { font-size: 1.9rem; }
+img { max-width: 100%; display: block; }
+a { color: var(--pink); }
+.container { width: min(1080px, 92%); margin: 0 auto; }
+.narrow { max-width: 720px; }
+
+/* Buttons (one style reused everywhere) */
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  background: var(--pink);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.button:hover { background: var(--pink-dark); border-color: var(--pink-dark); transform: translateY(-2px); }
+.button-outline { background: transparent; color: var(--pink); }
+.button-outline:hover { color: var(--white); }
+.button-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+:focus-visible { outline: 3px solid var(--pink-dark); outline-offset: 3px; }
+
+/* The "bead line": a row of pearls drawn only with CSS */
+.bead-line {
+  height: 20px;
+  background: radial-gradient(circle at 10px 10px, #ffffff 0 4px, #f2b8cb 5px 8px, transparent 9px) repeat-x;
+  background-size: 20px 20px;
+}
+
+/* 3. NAVIGATION */
+.site-header {
+  position: sticky;       /* stays at top while scrolling */
+  top: 0;
+  z-index: 10;
+  background: var(--white);
+  border-bottom: 2px solid var(--soft);
+}
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; }
+.logo { font-size: 1.4rem; font-weight: 700; text-decoration: none; color: var(--pink); }
+.menu-list { display: flex; gap: 26px; list-style: none; margin: 0; padding: 0; }
+.menu-list a { color: var(--text); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+.menu-list a:hover { color: var(--pink); }
+.menu-button {
+  display: none;          /* only shown on small screens */
+  padding: 8px 16px;
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* 4. HERO (text on the left, photo on the right) */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 56px 0 48px;
+  animation: fade-in 0.8s ease-out;   /* the one entrance animation on the page */
+}
+.hero-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; border: 6px solid var(--white); box-shadow: 0 8px 24px rgba(194, 69, 111, 0.18); }
+@keyframes fade-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+/* 5. SECTIONS */
+.section { padding: 56px 0; }
+.section-soft { background: var(--soft); }
+.section-note { margin-bottom: 20px; }
+
+/* 6. GALLERY */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.filter {
+  padding: 8px 18px;
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--pink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.filter:hover, .filter.active { background: var(--pink); color: var(--white); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.piece { margin: 0; aspect-ratio: 1 / 1; overflow: hidden; border-radius: var(--radius); background: var(--white); cursor: zoom-in; }
+.piece img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+.piece:hover img { transform: scale(1.06); }
+.piece.is-hidden { display: none; }
+
+/* 7. ORDER STEPS */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; padding: 24px; background: var(--white); border: 2px solid var(--soft); border-radius: var(--radius); }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 12px; border-radius: 50%; background: var(--pink); color: var(--white); font-weight: 700; }
+.steps strong { display: block; margin-bottom: 4px; }
+
+/* 8. CONTACT AND FORM */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.enquiry { padding: 28px; background: var(--white); border-radius: var(--radius); }
+.enquiry label { display: block; margin: 14px 0 4px; font-weight: 700; }
+.enquiry input, .enquiry select, .enquiry textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--soft);
+  border-radius: 10px;
+  font: inherit;
+  color: var(--text);
+}
+.enquiry input:focus, .enquiry select:focus, .enquiry textarea:focus { border-color: var(--pink); outline: none; }
+.enquiry .field-error { border-color: #b3261e; }
+.form-status { min-height: 1.5em; margin: 12px 0; font-weight: 700; }
+.form-status.error { color: #b3261e; }
+.form-status.ok { color: #2e7d32; }
+
+/* Footer */
+.site-footer { padding: 24px 0 32px; text-align: center; background: var(--soft); }
+.site-footer p { margin: 0; }
+
+/* 9. LIGHTBOX (full screen photo viewer) */
+.lightbox { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(74, 38, 52, 0.9); }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-height: 90vh; max-width: 100%; border-radius: var(--radius); }
+.lightbox-close { position: absolute; top: 16px; right: 16px; padding: 8px 18px; border: none; border-radius: 999px; background: var(--white); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+
+/* 10. MOBILE (screens narrower than 760px) */
+@media (max-width: 760px) {
+  h1 { font-size: 2rem; }
+  .hero, .contact-grid, .steps { grid-template-columns: 1fr; }
+  .hero { padding-top: 32px; }
+  .menu-button { display: block; }
+  .menu-list {
+    display: none;                 /* hidden until the Menu button is pressed */
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--white);
+    border-bottom: 2px solid var(--soft);
+  }
+  .menu-list.open { display: flex; }
+  .menu-list a { display: block; padding: 14px 4%; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero { animation: none; }
+  * { transition: none !important; }
+}

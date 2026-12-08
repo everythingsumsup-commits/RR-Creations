@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RR Creations | Handmade Beadwork</title>
+  <meta name="description" content="RR Creations makes handmade pearl beadwork: keychains, vases, coasters, flower motifs and more. Message to order.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION (stays at the top while scrolling) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">RR Creations</a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="menuList">Menu</button>
+      <ul class="menu-list" id="menuList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#order">How to order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME / HERO ===== -->
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <h1>Handmade beadwork, made with love</h1>
+        <p>Keychains, vases, coasters, flower motifs and more. Every piece is strung bead by bead by hand.</p>
+        <div class="button-row">
+          <a href="#collection" class="button">See the collection</a>
+          <a href="#contact" class="button button-outline">Order a piece</a>
+        </div>
+      </div>
+      <img class="hero-image" src="images/hero.jpg" alt="Pair of pink and pearl beaded vases">
+    </section>
+    <div class="bead-line" aria-hidden="true"></div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section container narrow" id="about">
+      <h2>About RR Creations</h2>
+      <p>RR Creations is a small handmade craft business. Beadwork is made here because it is loved, not to chase sales, so every piece gets time and care and the prices stay fair.</p>
+      <p>The range is wide and keeps growing: the same design often comes in many colours and variations.</p>
+    </section>
+
+    <!-- ===== COLLECTION (filter buttons + photo grid) ===== -->
+    <section class="section section-soft" id="collection">
+      <div class="container">
+        <h2>The collection</h2>
+        <p class="section-note">Tap a photo to see it bigger. Many designs come in different colours, so feel free to ask. Prices can be enquired for: message or call to know the price of any piece.</p>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="keychains" aria-pressed="false">Keychains</button>
+          <button class="filter" data-filter="vases" aria-pressed="false">Vases and pots</button>
+          <button class="filter" data-filter="coasters" aria-pressed="false">Coasters and mats</button>
+          <button class="filter" data-filter="motifs" aria-pressed="false">Flowers and motifs</button>
+          <button class="filter" data-filter="more" aria-pressed="false">More</button>
+        </div>
+        <div class="gallery" id="gallery">
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-doll.jpg" alt="Beaded doll keychain in pink and pearl beads" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-swan.jpg" alt="Pink swan beaded keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-letter-s.jpg" alt="Yellow beaded letter S keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-letter-c.jpg" alt="Yellow beaded letter C keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-teddy.jpg" alt="Beaded teddy face keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-purple.jpg" alt="Purple beaded keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-pearl.jpg" alt="Pearl and red beaded keychain" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="keychains">
+        <img src="images/keychain-hearts.jpg" alt="Blue and red beaded heart keychains" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/vase-pearl.jpg" alt="Pearl beaded flower vases with red bead accents" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/vase-pink.jpg" alt="Pair of pink and pearl beaded vases" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/vase-striped.jpg" alt="Red and pearl striped beaded vases" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/pot-red-rim.jpg" alt="Small beaded pot with a red bead rim" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/pot-pearl.jpg" alt="Pearl beaded pot with red bead trim" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/pot-coloured.jpg" alt="Pearl beaded pots with coloured bead details" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/candle-holder.jpg" alt="Beaded holder with a flameless candle" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="vases">
+        <img src="images/vase-slim.jpg" alt="Slim pearl beaded vases" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/mat-teal.jpg" alt="Teal and cream hexagon beaded mat" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/coaster-orange.jpg" alt="Pearl and orange hexagon coaster" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/mat-red.jpg" alt="Red and white hexagon beaded mat" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/coasters-three.jpg" alt="Three hexagon coasters in red, navy and green" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/mat-round-red.jpg" alt="Round red and pearl beaded mat with scalloped edge" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/mat-purple.jpg" alt="Round purple and pearl beaded mat" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/coaster-pink.jpg" alt="Pink and white square beaded coaster" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="coasters">
+        <img src="images/mat-navy.jpg" alt="Navy and cream hexagon beaded mat" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/flowers-orange.jpg" alt="Orange beaded flowers" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/flower-gold-blue.jpg" alt="Gold and blue beaded flower motif" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/flower-purple.jpg" alt="Purple and pearl beaded flower motifs" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/snowflake-red.jpg" alt="Pearl and red beaded snowflake motif" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/star-pink.jpg" alt="Pearl and pink beaded star motif" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/motif-yellow.jpg" alt="Yellow-green and pearl beaded motif" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/flower-pink.jpg" alt="Pink and cream beaded flower motifs" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="motifs">
+        <img src="images/swastik.jpg" alt="Pearl and red beaded swastik motif" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="more">
+        <img src="images/bowls.jpg" alt="Pearl and peach beaded bowls" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="more">
+        <img src="images/bangle-purple.jpg" alt="Pearl and purple beaded bangle" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="more">
+        <img src="images/bangle-blue.jpg" alt="Pearl and blue beaded bangle" loading="lazy">
+      </figure>
+      <figure class="piece" data-category="more">
+        <img src="images/plate-border.jpg" alt="Steel plate decorated with a beaded flower border" loading="lazy">
+      </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW TO ORDER (this really is a sequence, so it is numbered) ===== -->
+    <section class="section container" id="order">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li><strong>Pick what you like</strong><span>Browse the collection and note the piece and colours you want.</span></li>
+        <li><strong>Message or call</strong><span>Send a message on WhatsApp or give a call. The form below fills the message for you.</span></li>
+        <li><strong>Confirm the details</strong><span>Colours, price and how you will receive it are shared in the chat.</span></li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT (buttons + enquiry form) ===== -->
+    <section class="section section-soft" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get in touch</h2>
+          <p>Orders are taken by chat and call. Choose what is easiest for you.</p>
+          <div class="button-row">
+            <a href="#" class="button" id="whatsappLink" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a href="#" class="button button-outline" id="callLink">Call</a>
+          </div>
+        </div>
+        <form class="enquiry" id="enquiryForm" novalidate>
+          <h3>Send an enquiry</h3>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Asha">
+          <label for="interest">I am interested in</label>
+          <select id="interest" name="interest">
+            <option>Keychains</option>
+            <option>Vases and pots</option>
+            <option>Coasters and mats</option>
+            <option>Flowers and motifs</option>
+            <option>Something else</option>
+          </select>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us the piece and colours you would like"></textarea>
+          <p class="form-status" id="formStatus" role="status"></p>
+          <button type="submit" class="button">Send on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="bead-line" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <p>RR Creations &middot; Handmade beadwork</p>
+  </footer>
+
+  <!-- ===== LIGHTBOX (big photo, hidden until a photo is tapped) ===== -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">Close</button>
+    <img id="lightboxImage" alt="">
+  </div>
+
+</body>
+</html>
